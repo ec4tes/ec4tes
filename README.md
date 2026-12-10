@@ -93,7 +93,7 @@ I also work with React and TypeScript on the frontend side.
 <h2>GitHub Overview</h2>
 
 <p>
-  <img src="https://img.shields.io/badge/Public_Repositories-14-30363D?style=flat-square">
+  <img src="https://img.shields.io/badge/Public_Repositories-18-30363D?style=flat-square">
   <img src="https://img.shields.io/badge/Main_Focus-Backend_Development-30363D?style=flat-square">
   <img src="https://img.shields.io/badge/Primary_Stack-Java_&_Spring_Boot-30363D?style=flat-square">
   <img src="https://img.shields.io/badge/Database-PostgreSQL-30363D?style=flat-square">
